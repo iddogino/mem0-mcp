@@ -13,7 +13,7 @@
 >   --name mem0-mcp \
 >   --type http \
 >   --url "https://mcp.mem0.ai/mcp" \
->   --clients "claude,claude code,cursor,windsurf,vscode,opencode"
+>   --clients "claude,claude code,cursor,windsurf,vscode,opencode,gamut"
 > ```
 
 # Mem0 MCP Server
@@ -64,7 +64,9 @@ pip install mem0-mcp-server
 
 ### Client Configuration
 
-Add this configuration to your MCP client:
+Add this configuration to your MCP client, or connect directly from [Gamut](https://www.gamut.so/mcp/search-ai/mem0) by going to **Connections** > **Add Connection** and searching for **Mem0**.
+
+For other clients, add this configuration:
 
 ```json
 {
